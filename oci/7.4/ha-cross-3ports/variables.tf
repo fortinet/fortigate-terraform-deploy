@@ -18,49 +18,53 @@ variable "instance_memory" {
   default = "8"
 }
 
-//x86
-//BYOL 7.4.9: ocid1.appcataloglisting.oc1..aaaaaaaam7ewzrjbltqiarxukuk72v2lqkdtpqtwxqpszqqvrm7likfnpt5q
-//PAYG 7.4.9 2ocpu: ocid1.appcataloglisting.oc1..aaaaaaaaif6zctibx6njnmob2a23l5if7voquhgsfqxi2ftog2yy3jxmuaa
-//PAYG 7.4.9 4ocup: ocid1.appcataloglisting.oc1..aaaaaaaabepjdf2sw2jkr77a7zrbog7ukzxepoexzgkoyvbw2j2jn7l4y7lq
-//PAYG 7.4.9 8ocup: ocid1.appcataloglisting.oc1..aaaaaaaa6e3iscizq3p24bfb5nr4wxsxzc3s6mzpekxgv7f2kse35akhg45q
-//PAYG 7.4.9 16ocup: ocid1.appcataloglisting.oc1..aaaaaaaawyxdympmdyxagwj2kr77zybopywouiivxd7vxfttwftkvnw2lqla
-//PAYG 7.4.9 24ocup: ocid1.appcataloglisting.oc1..aaaaaaaamc75m7b3rukv6vd573mdrdqnlqabrbhmz5fggvvtalq3ckfl3zqa
-//ARM
-//BYOL 7.4.9:  ocid1.appcataloglisting.oc1..aaaaaaaam7ewzrjbltqiarxukuk72v2lqkdtpqtwxqpszqqvrm7likfnpt5q
-//PAYG 7.4.9 2ocpu:  ocid1.appcataloglisting.oc1..aaaaaaaaif6zctibx6njnmob2a23l5if7voquhgsfqxi2ftog2yy3jxmuaba
-//PAYG 7.4.9 4ocup:  ocid1.appcataloglisting.oc1..aaaaaaaabepjdf2sw2jkr77a7zrbog7ukzxepoexzgkoyvbw2j2jn7l4y7lq
-//PAYG 7.4.9 8ocup:  ocid1.appcataloglisting.oc1..aaaaaaaa6e3iscizq3p24bfb5nr4wxsxzc3s6mzpekxgv7f2kse35akhg45q
-//PAYG 7.4.9 16ocup: ocid1.appcataloglisting.oc1..aaaaaaaawyxdympmdyxagwj2kr77zybopywouiivxd7vxfttwftkvnw2lqla
-//PAYG 7.4.9 24ocup: ocid1.appcataloglisting.oc1..aaaaaaaamc75m7b3rukv6vd573mdrdqnlqabrbhmz5fggvvtalq3ckfl3zqa
+//BYOL  ocid1.appcataloglisting.oc1..aaaaaaaam7ewzrjbltqiarxukuk72v2lqkdtpqtwxqpszqqvrm7likfnpt5q
+//2 OCPU   ocid1.appcataloglisting.oc1..aaaaaaaaif6zctibx6njnmob2a23l5if7voquhgsfqxi2ftog2yy3jxmuaba
+//4 core ocid1.appcataloglisting.oc1..aaaaaaaabepjdf2sw2jkr77a7zrbog7ukzxepoexzgkoyvbw2j2jn7l4y7lq
+//8 OCPU   ocid1.appcataloglisting.oc1..aaaaaaaa6e3iscizq3p24bfb5nr4wxsxzc3s6mzpekxgv7f2kse35akhg45q
+//16 OCPU   ocid1.appcataloglisting.oc1..aaaaaaaawyxdympmdyxagwj2kr77zybopywouiivxd7vxfttwftkvnw2lqla
+//24 core ocid1.appcataloglisting.oc1..aaaaaaaamc75m7b3rukv6vd573mdrdqnlqabrbhmz5fggvvtalq3ckfl3zqa
 
 variable "mp_listing_id" {
-  default = "ocid1.appcataloglisting.oc1..aaaaaaaabepjdf2sw2jkr77a7zrbog7ukzxepoexzgkoyvbw2j2jn7l4y7lq" //x86 4 cores
+  default = "ocid1.appcataloglisting.oc1..aaaaaaaabepjdf2sw2jkr77a7zrbog7ukzxepoexzgkoyvbw2j2jn7l4y7lq" //
 }
 
-//x86
-//BYOL 7.4.9:  ocid1.image.oc1..aaaaaaaa3jzlu266v4duvkvu4l5lziu3rhpfyjj2vofbpptswmkog3nccehq
-//PAYG 7.4.9 2ocpu:  ocid1.image.oc1..aaaaaaaaqla3waj3lpy6xirop5vivep35d66sqpqstjtrt5diff3cydonmja
-//PAYG 7.4.9 4ocup:  ocid1.image.oc1..aaaaaaaal2h75734ckxmq5z5vgjbmznqk2ujagpuhdvia6slfsbhldvhakha
-//PAYG 7.4.9 8ocup:  ocid1.image.oc1..aaaaaaaa5dbwvlsosqwoizum5ofm5uvnzvpsmkppy4xsoovchkyihaqo243a
-//PAYG 7.4.9 16ocup: ocid1.image.oc1..aaaaaaaa4bto4gkyr3ih4tugcgulr4kilbupvvs6iowohycrgi3nwzinxp2a
-//PAYG 7.4.9 24ocup: ocid1.image.oc1..aaaaaaaayacizfybvrkzix3znb54bblrgmg3eyx6njaugswcrym56yrebena
-//ARM
-//BYOL 7.4.9:  ocid1.image.oc1..aaaaaaaadjbuji7ltjrimr3d5yfavmugkdpmex2nh7wxpvdq7mvivfmtrjtq
-//PAYG 7.4.9 2ocpu:  ocid1.image.oc1..aaaaaaaarf677hv6jv5hgzjmdpz6dzowrv6tlyh3db2cz7fnwnwcm4cawcya
-//PAYG 7.4.9 4ocup:  ocid1.image.oc1..aaaaaaaawwp3frc6xkoqm6tureogq6annnoegv2vorrk46mlncmv2ymjvoua
-//PAYG 7.4.9 8ocup:  ocid1.image.oc1..aaaaaaaaa7uyew2zzfo3ttfcfxr26eugwkmxvjuttxg2rbbdbx7keclq57ra
-//PAYG 7.4.9 16ocup:  ocid1.image.oc1..aaaaaaaawrajcygnfwzjo2hfcjrhbnxkzasozmstvyutkyc5xo3skwgncu2q
-//PAYG 7.4.9 24ocup:  ocid1.image.oc1..aaaaaaaaxwtqpse6c44nrumc4pgvmleqaqeggpov6nhunasnd5qrgiekz63q
+# FOS 7.2.14
+#BYOL
+#X64: ocid1.image.oc1..aaaaaaaaigwkmtbkeozmnq6c2bb4fuuccs5aghns73txo53dtfliw4id3xaq
+#ARM64: ocid1.image.oc1..aaaaaaaapn7rgcp4vguayx7m4ibaxzfy5prwzqaar53xckznbw6imdmjm2fa
+#
+#2core
+#X64: ocid1.image.oc1..aaaaaaaar5sjiioof6eoaivgvrojtz2m2dn4ajb6q67h57ainvqk5jhc6yfa
+#ARM64: ocid1.image.oc1..aaaaaaaaa7kst4as5cagwprl66vbjgna77wouqhfccs2rxosadz6x62wnboa
+#
+#4core
+#X64: ocid1.image.oc1..aaaaaaaa2ubrwarvccqmvm6bb7xyrzldwixcbkupryfy3wgr3v7p4mczkj2q
+#ARM64: ocid1.image.oc1..aaaaaaaa6qtboakhr7q4nsbaila7hbqicapucmcvn47ptxnv2p2vne63w2ma
+#
+#8core
+#X64: ocid1.image.oc1..aaaaaaaaer52yepttdpgw2vmfmv7xcyqvpqy6jyjkcniioexr5l7tar26mca
+#ARM64: ocid1.image.oc1..aaaaaaaau2qq7l73vdnfifriihy2uc35o6chgijdo4cvuwpxxbpf3xnyxtza
+#
+#16core
+#X64: ocid1.image.oc1..aaaaaaaaga3ml7doluuk63peihc3dwndvk2iuaz3ooiicezcpvmmzq7kngea
+#ARM64: ocid1.image.oc1..aaaaaaaacdttoetjj3atsua7rurvew3ozcefctoq6yvfqw5p5bk7va6lob3q
+#
+#
+#24core
+#X64: ocid1.image.oc1..aaaaaaaa3zux6fjj7r4wia3jkkxdln42bd2bw3sbvm3cjbf5k2pqrbmmrxxa
+#ARM64: ocid1.image.oc1..aaaaaaaasxn27d65rfkhckak6wqnzd2ni65uuavjxc3acrnxgqxu7ldqujda
 
+// Image
 variable "mp_listing_resource_id" {
-  default = "ocid1.image.oc1..aaaaaaaal2h75734ckxmq5z5vgjbmznqk2ujagpuhdvia6slfsbhldvhakha" //x86 payg 4 cores
+  default = "ocid1.image.oc1..aaaaaaaa2ubrwarvccqmvm6bb7xyrzldwixcbkupryfy3wgr3v7p4mczkj2q" //x86
+//     default = "ocid1.image.oc1..aaaaaaaa6qtboakhr7q4nsbaila7hbqicapucmcvn47ptxnv2p2vne63w2ma"
 }
 
 // Version
-// x64 - 7.4.9_(_X64_)
-// ARM - 7.4.9_(_ARM64_)
 variable "mp_listing_resource_version" {
-  default = "7.4.9_(_X64_)"
+  default = "7.2.14_(_X64_)"
+//    default = "7.2.14_(_ARM64_)"
 }
 
 // instance shape
