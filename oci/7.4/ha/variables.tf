@@ -17,41 +17,42 @@ variable "mp_listing_id" {
   default = "ocid1.appcataloglisting.oc1..aaaaaaaabepjdf2sw2jkr77a7zrbog7ukzxepoexzgkoyvbw2j2jn7l4y7lq" //
 }
 
-# FOS 7.4.13
+# FOS 7.2.14
 #BYOL
-#X64: ocid1.image.oc1..aaaaaaaafhcjtajej2meec2zg64scsn6fjykmodh2udbufefvl7dah5jaexq
-#ARM64: ocid1.image.oc1..aaaaaaaaqmzqwfzp2a2p2hycqsz3wj4j5rntqgfqjpaylwbd5dgakukh6j6q
+#X64: ocid1.image.oc1..aaaaaaaaigwkmtbkeozmnq6c2bb4fuuccs5aghns73txo53dtfliw4id3xaq
+#ARM64: ocid1.image.oc1..aaaaaaaapn7rgcp4vguayx7m4ibaxzfy5prwzqaar53xckznbw6imdmjm2fa
 #
 #2core
-#X64: ocid1.image.oc1..aaaaaaaaa2vag4cv7deqizwjdbjvxs7fjwwigtqlwy73pshpjgmesc53sjaa
-#ARM64: ocid1.image.oc1..aaaaaaaafdd7fl6ldpw6anxcpqycfclrdzuwceelmuirg474bbw6inq3i63q
+#X64: ocid1.image.oc1..aaaaaaaar5sjiioof6eoaivgvrojtz2m2dn4ajb6q67h57ainvqk5jhc6yfa
+#ARM64: ocid1.image.oc1..aaaaaaaaa7kst4as5cagwprl66vbjgna77wouqhfccs2rxosadz6x62wnboa
 #
 #4core
-#X64: ocid1.image.oc1..aaaaaaaamlhh23ucxv64fk6jcxgw3fd3vntbnf5ejxn7sohjxr3a3gb4ru3q
-#ARM64: ocid1.image.oc1..aaaaaaaaqzfmefksnykzm7jkcylwf3kyqgwrkw7qhjmgcm3zi6ftdq67isnq
+#X64: ocid1.image.oc1..aaaaaaaa2ubrwarvccqmvm6bb7xyrzldwixcbkupryfy3wgr3v7p4mczkj2q
+#ARM64: ocid1.image.oc1..aaaaaaaa6qtboakhr7q4nsbaila7hbqicapucmcvn47ptxnv2p2vne63w2ma
 #
 #8core
-#X64: ocid1.image.oc1..aaaaaaaa2xt7qdeajuxaawkc3pdjzvyzkad2frrjhkr5xpn7hryzl2sn3a3a
-#ARM64: ocid1.image.oc1..aaaaaaaa4vxxlw4ecveoyg4z7qzgvpqkifyjmhunvpqpxwf22fyufphor7cq
+#X64: ocid1.image.oc1..aaaaaaaaer52yepttdpgw2vmfmv7xcyqvpqy6jyjkcniioexr5l7tar26mca
+#ARM64: ocid1.image.oc1..aaaaaaaau2qq7l73vdnfifriihy2uc35o6chgijdo4cvuwpxxbpf3xnyxtza
 #
 #16core
-#X64: ocid1.image.oc1..aaaaaaaanz6dyemjei4slqnsp3zl4hfab7tvgw2dxowifzt2qc53ds7j5e3q
-#ARM64: ocid1.image.oc1..aaaaaaaanqrlexp7zha6hq5npq4gsstvjauklmhsrr4egz5tnps5b7mp5l5q
+#X64: ocid1.image.oc1..aaaaaaaaga3ml7doluuk63peihc3dwndvk2iuaz3ooiicezcpvmmzq7kngea
+#ARM64: ocid1.image.oc1..aaaaaaaacdttoetjj3atsua7rurvew3ozcefctoq6yvfqw5p5bk7va6lob3q
+#
 #
 #24core
-#X64: ocid1.image.oc1..aaaaaaaa3i4rspar73qxh6u2zqcu6acvsnuwgwpmsmar2nqbyo2xpmyza3ma
-#ARM64: ocid1.image.oc1..aaaaaaaa5yw6cobjg5kafy3wd4bbwwo7irxh2th7qxsngzagbjafagyuedbq
+#X64: ocid1.image.oc1..aaaaaaaa3zux6fjj7r4wia3jkkxdln42bd2bw3sbvm3cjbf5k2pqrbmmrxxa
+#ARM64: ocid1.image.oc1..aaaaaaaasxn27d65rfkhckak6wqnzd2ni65uuavjxc3acrnxgqxu7ldqujda
 
 // Image
 variable "mp_listing_resource_id" {
-     default = "ocid1.image.oc1..aaaaaaaamlhh23ucxv64fk6jcxgw3fd3vntbnf5ejxn7sohjxr3a3gb4ru3q"   //x86
-//   default = "ocid1.image.oc1..aaaaaaaaqzfmefksnykzm7jkcylwf3kyqgwrkw7qhjmgcm3zi6ftdq67isnq"
+  default = "ocid1.image.oc1..aaaaaaaa2ubrwarvccqmvm6bb7xyrzldwixcbkupryfy3wgr3v7p4mczkj2q" //x86
+//     default = "ocid1.image.oc1..aaaaaaaa6qtboakhr7q4nsbaila7hbqicapucmcvn47ptxnv2p2vne63w2ma"
 }
 
 // Version
 variable "mp_listing_resource_version" {
-  default = "7.4.13_(_X64_)"
-//  default = "7.4.13_(_ARM64_)"
+  default = "7.2.14_(_X64_)"
+//    default = "7.2.14_(_ARM64_)"
 }
 
 // Cert use for SDN Connector setting
