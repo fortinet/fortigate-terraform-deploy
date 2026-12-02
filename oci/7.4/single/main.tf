@@ -182,7 +182,9 @@ resource "oci_core_instance" "vm" {
   }
 
   launch_options {
-    network_type = "VFIO"
+    // VFIO or PARAVIRTUALIZED
+    network_type = "PARAVIRTUALIZED"
+    //  network_type = "VFIO"
   }
 
   source_details {
