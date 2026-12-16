@@ -32,7 +32,7 @@ variable "licenses" {
 
 // FortiGate VM version to deploy
 variable "fgt_version" {
-  default = "8.0.2"
+  default = "8.0.3"
 }
 
 // License Type to create FortiGate-VM
