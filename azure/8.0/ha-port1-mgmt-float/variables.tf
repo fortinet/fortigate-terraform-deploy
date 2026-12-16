@@ -99,7 +99,7 @@ variable "fgtsku" {
 
 variable "fgtversion" {
   type    = string
-  default = "8.0.2"
+  default = "8.0.3"
 }
 
 variable "adminusername" {
