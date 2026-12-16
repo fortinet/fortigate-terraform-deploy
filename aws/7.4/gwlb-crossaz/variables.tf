@@ -86,333 +86,332 @@ variable "size" {
   default = "c6g.xlarge"
 }
 
-// AMIs for FGTVM-7.4.13
+// AMIs for FGTVM-7.4.14
 variable "fgtami" {
   type = map(any)
   default = {
     af-south-1 = {
       arm = {
-        byol = "ami-00787afb1f2e4a9de"
-        payg = "ami-09d91ea049c7ada51"
+        byol = "ami-09799ea3deec2722b"
+        payg = "ami-0e2d865e5b583aa22"
       },
       x86 = {
-        byol = "ami-00eb568fa511a35f6"
-        payg = "ami-038704896e3a5e389"
+        byol = "ami-0161a2d9ee110c4bb"
+        payg = "ami-09072f3226ec12d60"
       }
     },
     ap-east-1 = {
       arm = {
-        byol = "ami-00de750de3b372258"
-        payg = "ami-0fb8cfab5cb662b4b"
+        byol = "ami-09a58b50037e232a4"
+        payg = "ami-0cc4659abbf097bcf"
       },
       x86 = {
-        payg = "ami-05df7e7c1396cd69b"
-        byol = "ami-0b7f0ad8078cd11d1"
+        payg = "ami-0302e910fa02722f1"
+        byol = "ami-0a5cb1e282b98ae14"
       }
     },
     ap-east-2 = {
       arm = {
-        byol = "ami-0821e2fbd05cf42b3"
-        payg = "ami-0d900b15fbbfeb55b"
+        byol = "ami-0530ef1f1e2d651d9"
+        payg = "ami-073dc54302084e630"
       },
       x86 = {
-        payg = "ami-0743c1ad589f8a5ab"
-        byol = "ami-0cfaf9ffd4c7ffe56"
+        byol = "ami-00c8af6d82f3c1ab8"
+        payg = "ami-0d7e2ad362e9d2412"
       }
     },
     ap-northeast-1 = {
       arm = {
-        payg = "ami-043894b23d4f30e0d"
-        byol = "ami-0e2b99aaa46285ad0"
+        byol = "ami-06f6403c72726c0cb"
+        payg = "ami-09d09738b3c66e659"
       },
       x86 = {
-        byol = "ami-0667ed2427f829a7c"
-        payg = "ami-0e3e97030e058f9bd"
+        byol = "ami-010c17199ebaaffdc"
+        payg = "ami-0862c66e60da2a113"
       }
     },
     ap-northeast-2 = {
       arm = {
-        payg = "ami-0030257f36cec868c"
-        byol = "ami-01e36214fc91d9c51"
+        payg = "ami-0135cab44fa29e72f"
+        byol = "ami-0910764b5d5a6e0fe"
       },
       x86 = {
-        byol = "ami-07ac664e715dfb7ab"
-        payg = "ami-07f2a180b6b4734be"
+        byol = "ami-0702d78ec9d8c5d31"
+        payg = "ami-08a6b567ea933919a"
       }
     },
     ap-northeast-3 = {
       arm = {
-        byol = "ami-06ff45f97b9df2f0a"
-        payg = "ami-09fa221d89ef82c11"
+        byol = "ami-049a50883a4ec9881"
+        payg = "ami-067c6c605732fffa2"
       },
       x86 = {
-        payg = "ami-0371e87b0d1f06666"
-        byol = "ami-0d5e8b308c0e34b61"
+        byol = "ami-049735f3c1f71651e"
+        payg = "ami-0dee897d6da346c71"
       }
     },
     ap-south-1 = {
       arm = {
-        payg = "ami-032fab99230e76901"
-        byol = "ami-0f5c45857b2514158"
+        payg = "ami-00fa3256a783f491a"
+        byol = "ami-0df1a557db8e6721f"
       },
       x86 = {
-        byol = "ami-00bb9b5e8a27528c5"
-        payg = "ami-0581a3d20fbb75367"
+        byol = "ami-02b7108ef984f1a8d"
+        payg = "ami-0589b3438130b6028"
       }
     },
     ap-south-2 = {
       arm = {
-        payg = "ami-08b44acbcd9bb58ae"
-        byol = "ami-096159218f797e7f2"
+        byol = "ami-0c5e6dda0c2025cd8"
+        payg = "ami-0f7ca360cb621c2bd"
       },
       x86 = {
-        byol = "ami-072bfc081cf532485"
-        payg = "ami-0b131e8d65086762f"
+        payg = "ami-01c1b7f0896b64e3f"
+        byol = "ami-02c8cd13c6b8d67a1"
       }
     },
     ap-southeast-1 = {
       arm = {
-        payg = "ami-0140e44268f905a53"
-        byol = "ami-0f7e396c8beba091b"
+        payg = "ami-06d81fc8341460edb"
+        byol = "ami-07fc13ba37e873195"
       },
       x86 = {
-        byol = "ami-00cf0bfb82863ae09"
-        payg = "ami-060836461bd6d7cbd"
+        payg = "ami-0076281bf592e9ad0"
+        byol = "ami-0018e183339e63e06"
       }
     },
     ap-southeast-2 = {
       arm = {
-        byol = "ami-05666bd1cdbd53a52"
-        payg = "ami-0a1b50186ad7b3451"
+        byol = "ami-016a18f02c114fde3"
+        payg = "ami-08be3ef0b343e4e3a"
       },
       x86 = {
-        payg = "ami-01871b9adef251a71"
-        byol = "ami-0b3d952d6613ba3bf"
+        byol = "ami-0220942c2c2e5700a"
+        payg = "ami-0cdd419eeacf9bad0"
       }
     },
     ap-southeast-3 = {
       arm = {
-        payg = "ami-0444a168ac006bbee"
-        byol = "ami-085740e06b5f7c826"
+        byol = "ami-01cf6c556787f17a6"
+        payg = "ami-08e6bc7b89a4f7e4b"
       },
       x86 = {
-        payg = "ami-06b54b8742506cd5c"
-        byol = "ami-0ac66d2169510669e"
+        payg = "ami-0b70d845a84d36f8b"
+        byol = "ami-0c4d4659522faf655"
       }
     },
     ap-southeast-4 = {
       arm = {
-        payg = "ami-0453aaa9d76577b64"
-        byol = "ami-098ee5fbbe4b1adc6"
+        byol = "ami-00f630642e17778bb"
+        payg = "ami-0530505aec73fd425"
       },
       x86 = {
-        byol = "ami-0028bc2ad9c49dd8e"
-        payg = "ami-02c3ebe2c15275589"
+        byol = "ami-0d4d6f8e2e188031c"
+        payg = "ami-0ddde996090435974"
       }
     },
     ap-southeast-5 = {
       arm = {
-        payg = "ami-00d2c62cf741a138e"
-        byol = "ami-09c9f6d02f9f7a6e1"
+        byol = "ami-02341630f919a4906"
+        payg = "ami-068aa5393b715ba77"
       },
       x86 = {
-        payg = "ami-082f3ffba5fd577a6"
-        byol = "ami-079fec7760e9935cc"
+        payg = "ami-0ff4fa17244f56e08"
+        byol = "ami-0fd399dcf2f9e004b"
       }
     },
     ap-southeast-6 = {
       arm = {
-        payg = "ami-01a5ea0ae7b0e80a8"
-        byol = "ami-0a9951ef0b89f99d9"
+        payg = "ami-060ce9a7964fc9215"
+        byol = "ami-087080447db80ef4c"
       },
       x86 = {
-        payg = "ami-0951ab5a216c07ed2"
-        byol = "ami-0e1cffe64df2ea5e1"
+        payg = "ami-09a6da0206c995c7d"
+        byol = "ami-0e9fb5145059ebed5"
       }
     },
     ap-southeast-7 = {
       arm = {
-        byol = "ami-06fc47388e3698b05"
-        payg = "ami-0989590109a9368bc"
+        byol = "ami-0b8d39c312efd9efe"
+        payg = "ami-0cc5c92fb80837fb8"
       },
       x86 = {
-        payg = "ami-070f8a1dcb2b02a79"
-        byol = "ami-0d3db1bb52b4aceb7"
+        payg = "ami-04960b75ec42fcf98"
+        byol = "ami-0686257dcf6f337d1"
       }
     },
     ca-central-1 = {
       arm = {
-        payg = "ami-025aa56b1f6d55c75"
-        byol = "ami-055243c482a2086f1"
+        byol = "ami-07ff93c9ad6f06adb"
+        payg = "ami-075f504c584189526"
       },
       x86 = {
-        byol = "ami-0ae2b64456b740c84"
-        payg = "ami-0b364162236c5a2a0"
+        byol = "ami-023cca29b01f455ec"
+        payg = "ami-06140f1c784b58deb"
       }
     },
     ca-west-1 = {
       arm = {
-        payg = "ami-019eee320cd70fbb9"
-        byol = "ami-0586e4775c171533c"
+        payg = "ami-028dbd34dc4e579d1"
+        byol = "ami-0f12ce8d3ed920116"
       },
       x86 = {
-        byol = "ami-02cfba9fb6be50b3f"
-        payg = "ami-06f01f10754b4dafa"
+        payg = "ami-018cd98b383a80a0c"
+        byol = "ami-031c430173241bdcb"
       }
     },
     eu-central-1 = {
       arm = {
-        payg = "ami-03c144fbfccb30867"
-        byol = "ami-0feb745c93786e2a1"
+        byol = "ami-0108dff86791849b9"
+        payg = "ami-06187ac4919bc56ef"
       },
       x86 = {
-        byol = "ami-07a0a1111f3adc300"
-        payg = "ami-0e2aed6964e96c728"
+        payg = "ami-0cc22edd5f3d5a8f8"
+        byol = "ami-0e78ac0c425fe0967"
       }
     },
     eu-central-2 = {
       arm = {
-        payg = "ami-04e91ad141297853e"
-        byol = "ami-0c38c5d3f960805c7"
+        payg = "ami-025c827e4d34bed05"
+        byol = "ami-0e626cdbbc10b37bd"
       },
       x86 = {
-        byol = "ami-0e52ff3ae62511328"
-        payg = "ami-0fcbac4ae73ee044a"
+        payg = "ami-0b99978ee61da1a27"
+        byol = "ami-0b9357923d0674409"
       }
     },
     eu-north-1 = {
       arm = {
-        byol = "ami-046ad9b39da34c8f0"
-        payg = "ami-0ee6d96bff320cab0"
+        payg = "ami-072d4a25690133cd7"
+        byol = "ami-0d9668735038eb86e"
       },
       x86 = {
-        byol = "ami-0252bb479b1146b93"
-        payg = "ami-0782ad7aeaa1af081"
+        payg = "ami-06375f16d13e9fc37"
+        byol = "ami-0f11096cabc322a14"
       }
     },
     eu-south-1 = {
       arm = {
-        payg = "ami-0086cad47bcbbb0a7"
-        byol = "ami-0a89154da73679124"
+        payg = "ami-00787d8fc4f036776"
+        byol = "ami-06572ea3d8bd94999"
       },
       x86 = {
-        payg = "ami-08c3d9cb1964814a5"
-        byol = "ami-0d8ed398b325515d0"
+        payg = "ami-029670b8921b89528"
+        byol = "ami-074af929ae00c6906"
       }
     },
     eu-south-2 = {
       arm = {
-        byol = "ami-001429af4b95c2314"
-        payg = "ami-01b88402da22d9afa"
+        byol = "ami-0ac9de6636e56b7d3"
+        payg = "ami-0c77a410cc07566bc"
       },
       x86 = {
-        payg = "ami-0128514ee4c902d08"
-        byol = "ami-0e3a1240e87038809"
+        byol = "ami-03b19ae7e2db33832"
+        payg = "ami-03b7ff939663e5a37"
       }
     },
     eu-west-1 = {
       arm = {
-        payg = "ami-051eaf788ba0c8402"
-        byol = "ami-0a2428c216dc50040"
+        payg = "ami-04da98b5e1d8badba"
+        byol = "ami-085f68f913e77c718"
       },
       x86 = {
-        payg = "ami-0489975b42ba46e8d"
-        byol = "ami-044a4bed0a17a9d02"
+        payg = "ami-0025d9a9a86948492"
+        byol = "ami-08ef9456d7d67d01f"
       }
     },
     eu-west-2 = {
       arm = {
-        byol = "ami-03a41c23eaa58bb7b"
-        payg = "ami-076fe18002bc6d017"
+        byol = "ami-0c207203d54b5f857"
+        payg = "ami-0ff14ea965dacdaf2"
       },
       x86 = {
-        byol = "ami-03d9215014ac2fb68"
-        payg = "ami-09b651076c09b6f4c"
+        payg = "ami-0acc80a6a6550a2d0"
+        byol = "ami-0ffd19616905d6230"
       }
     },
     eu-west-3 = {
       arm = {
-        byol = "ami-0136d9b9aff55e881"
-        payg = "ami-022d84a5e8528566e"
+        byol = "ami-0a76bc34f47b05edf"
+        payg = "ami-0f68ec7cf6c7d4a49"
       },
       x86 = {
-        byol = "ami-07719eb63c3debca1"
-        payg = "ami-0fefaa77db9c688c0"
+        payg = "ami-01b09050309244e09"
+        byol = "ami-0f14fa3733846410e"
       }
     },
-    l-central-1 = {
+    il-central-1 = {
       arm = {
-        payg = "ami-0148c27988d1e3a79"
-        byol = "ami-08197139517546f2c"
+        byol = "ami-0353cfb546b66f0be"
+        payg = "ami-0dee9762aa0c5f198"
       },
       x86 = {
-        byol = "ami-0a5ca9b59c9981627"
-        payg = "ami-09f0328894b7634dd"
+        payg = "ami-0d33699a972a71708"
+        byol = "ami-0eaf8b6903d1456ba"
       }
     },
     mx-central-1 = {
       arm = {
-        byol = "ami-0403d66fbef99ca7e"
-        payg = "ami-0d71d618dc9237cb7"
+        byol = "ami-042cf3a56dbedaf24"
+        payg = "ami-0b9fca9a93be38c4b"
       },
       x86 = {
-        byol = "ami-0608965cd824d4de2"
-        payg = "ami-0e86cc27b17eee65d"
+        byol = "ami-0293fff07659200ed"
+        payg = "ami-0513e67aef5d1b3b4"
       }
     },
     sa-east-1 = {
       arm = {
-        byol = "ami-036080d6bba065b2f"
-        payg = "ami-078f75b46d26ca878"
+        payg = "ami-0a7859563b865e5a2"
+        byol = "ami-0ea3f5099b9cbfb6f"
       },
       x86 = {
-        payg = "ami-074251d24bfc176d7"
-        byol = "ami-08cb6dd9f5803d249"
+        byol = "ami-0e1e38ec41b7b408e"
+        payg = "ami-0fa730e788b6e10ec"
       }
     },
     us-east-1 = {
       arm = {
-        byol = "ami-0404fc505e249249b"
-        payg = "ami-0f834c2391c9a2039"
+        payg = "ami-0b5dc871bdc378b9a"
+        byol = "ami-0b50969d5fda7f73a"
       },
       x86 = {
-        payg = "ami-024dd3d15405babfa"
-        byol = "ami-084fb0688c96803b9"
+        byol = "ami-06174cdd37694b8a5"
+        payg = "ami-0efb4896976fe6aef"
       }
     },
     us-east-2 = {
       arm = {
-        payg = "ami-08d1352d495cecb76"
-        byol = "ami-09f66d73c018c3f7f"
+        byol = "ami-0179f15cd05c13472"
+        payg = "ami-0fdf7f4db7c72e7af"
       },
       x86 = {
-        payg = "ami-0431722907856b98e"
-        byol = "ami-0912190489f9d6695"
+        byol = "ami-02a115bd458c244f3"
+        payg = "ami-03a9531a3c1d38a48"
       }
     },
     us-west-1 = {
       arm = {
-        payg = "ami-03dac66d3b88ed686"
-        byol = "ami-0ef8c3e4eb29f6974"
+        byol = "ami-078831cffcd075be0"
+        payg = "ami-077b4c99b983140e1"
       },
       x86 = {
-        payg = "ami-007b3ed9044797537"
-        byol = "ami-0a8094e43330c08c2"
+        byol = "ami-067eab10f5c80477e"
+        payg = "ami-07b4f1d1bde70c0ec"
       }
     },
     us-west-2 = {
       arm = {
-        payg = "ami-01c8fa3f47a7ea191"
-        byol = "ami-0e292ea9477e3859c"
+        byol = "ami-0454fc8ebb6af47f7"
+        payg = "ami-0dffe3229253a41b7"
       },
       x86 = {
-        payg = "ami-01752a368158800ba"
-        byol = "ami-0c7ae838d9790a210"
+        payg = "ami-039a727ef6ae90951"
+        byol = "ami-0910b8a02faee91e7"
       }
     }
   }
 }
-
 
 //  Existing SSH Key on the AWS 
 variable "keyname" {
