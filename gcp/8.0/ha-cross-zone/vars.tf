@@ -29,14 +29,14 @@ variable "token" {
 }
 
 # FortiGate Image name
-# 8.0.2 x86 payg is projects/fortigcp-project-001/global/images/fortinet-fgtondemand-802-20261016-001-w-license
-# 8.0.2 x86 byol is projects/fortigcp-project-001/global/images/fortinet-fgt-802-20261016-001-w-license
-# 8.0.2 arm payg is projects/fortigcp-project-001/global/images/fortinet-fgtondemand-arm64-802-20261016-001-w-license
-# 8.0.2 arm byol is projects/fortigcp-project-001/global/images/fortinet-fgt-arm64-802-20261016-001-w-license
+# 8.0.3 x86 payg is projects/fortigcp-project-001/global/images/fortinet-fgtondemand-803-20261201-001-w-license
+# 8.0.3 x86 byol is projects/fortigcp-project-001/global/images/fortinet-fgt-803-20261201-001-w-license
+# 8.0.3 arm payg is projects/fortigcp-project-001/global/images/fortinet-fgtondemand-arm64-803-20261201-001-w-license
+# 8.0.3 arm byol is projects/fortigcp-project-001/global/images/fortinet-fgt-arm64-803-20261201-001-w-license
 
 variable "image" {
   type    = string
-  default = "projects/fortigcp-project-001/global/images/fortinet-fgtondemand-802-20261016-001-w-license"
+  default = "projects/fortigcp-project-001/global/images/fortinet-fgtondemand--803-20261201-001-w-license"
 }
 
 # GCP VNIC type
