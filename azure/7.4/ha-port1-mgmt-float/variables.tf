@@ -99,7 +99,7 @@ variable "fgtsku" {
 // FOS version
 variable "fgtversion" {
   type    = string
-  default = "7.4.13"
+  default = "7.4.14"
 }
 
 variable "adminusername" {
