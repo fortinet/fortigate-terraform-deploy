@@ -11,7 +11,7 @@ A Terraform script to deploy a FortiGate-VM HA Cluster on OCI with 3 ports setup
 ## Deployment overview
 Terraform deploys the following components:
    - A Virtual Cloud Network (VPC) with two public subnets
-   - A VCN with one private subnets
+   - A VCN with one private subnet
    - Two FortiGate-VM instances with 3 NICs.  hamgmt/sync, untrust, and trust. It will use port1 for both hamgmt and hasync port 
    - Four firewall rules: one for external, one for internal, one for sync/HA management.
 

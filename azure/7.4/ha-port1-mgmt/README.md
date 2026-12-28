@@ -16,7 +16,7 @@ A Terraform script to deploy a FortiGate-VM Cluster on Azure
 * Terraform Provider AzureRM >= 2.24.0
 * Terraform Provider Template >= 2.2.0
 * Terraform Provider Random >= 3.1.0
-* Azure Service Principal authenication token(https://docs.fortinet.com/document/fortigate-public-cloud/7.4.0/azure-administration-guide/948968) 
+* Azure Service Principal authentication token(https://docs.fortinet.com/document/fortigate-public-cloud/7.4.0/azure-administration-guide/948968) 
 
 ## Deployment overview
 
@@ -87,7 +87,7 @@ PAYG az vm image terms accept --publisher fortinet --offer fortinet_fortigate-vm
 
 ##Fabric Connector
 
-The FortiGate-VM uses Service Principal for the SDN Fabric Connector. A SDN Fabric Connector is created automatically during deployment.  User needs to configure the Azure Service Principal prior to the deployment.  More information can be found on the [Fortinet Documentation Libary](https://docs.fortinet.com/document/fortigate-public-cloud/7.4.0/azure-administration-guide/948968).
+The FortiGate-VM uses Service Principal for the SDN Fabric Connector. A SDN Fabric Connector is created automatically during deployment.  User needs to configure the Azure Service Principal prior to the deployment.  More information can be found on the [Fortinet Documentation Library](https://docs.fortinet.com/document/fortigate-public-cloud/7.4.0/azure-administration-guide/948968).
 
 ## Support
 

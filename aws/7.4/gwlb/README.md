@@ -1,6 +1,6 @@
 # Deployment of a FortiGate-VM (BYOL/PAYG) on the AWS with GWLB integration
 ## Introduction
-A Terraform script to deploy a FortiGate-VM on AWS with Gateway Load Balancer intergration.
+A Terraform script to deploy a FortiGate-VM on AWS with Gateway Load Balancer integration.
 
 ## Requirements
 * [Terraform](https://learn.hashicorp.com/terraform/getting-started/install.html) >= 1.0.0
@@ -22,7 +22,7 @@ Terraform deploys the following components:
     - 1 Route table with public subnet association, and default route with target to Internet Gateway. 
    - One FortiGate-VM instance with 2 NICs : port1 on public subnet and port2 on private subnet
      - port2 will be in its own FG-traffic vdom.
-     - A geneve interface will be created base on port2 during bootstrap and this will be the interface where traffic will received from the Gateway Load Balancer.
+     - A geneve interface will be created based on port2 during bootstrap and this will be the interface where traffic will be received from the Gateway Load Balancer.
    - Two Network Security Group rules: one for external, one for internal.
    - One Gateway Load Balancer with single target to one FortiGate.
         
